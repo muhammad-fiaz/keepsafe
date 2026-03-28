@@ -1,5 +1,10 @@
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 VERSION = "0.0.1"  # Version of your package
 DESCRIPTION = 'Keepsafe: Securely store and distribute sensitive information like passwords and keys.'
 
