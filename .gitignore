@@ -9,3 +9,5 @@ gen
 /.venv/
 /.eggs/
 /keepsafe.egg-info/
+config.bat
+node_modules
